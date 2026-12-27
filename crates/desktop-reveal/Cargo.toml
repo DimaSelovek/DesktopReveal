@@ -1,0 +1,23 @@
+[package]
+name = "desktop-reveal"
+version = "0.1.4"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "DesktopReveal"
+path = "src/main.rs"
+
+[dependencies]
+smooth-core.workspace = true
+smooth-compose.workspace = true
+smooth-platform.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+windows.workspace = true
+winrust-common = { path = "../winrust-common" }
+
+[build-dependencies]
+embed-resource = "3"

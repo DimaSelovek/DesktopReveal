@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="38" height="22" viewBox="0 0 38 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Switch on">
+<rect width="38" height="22" rx="11" fill="url(#paint0_linear_0_6)"/>
+<rect x="0.5" y="0.5" width="37" height="21" rx="10.5" stroke="#F0F5FF" stroke-opacity="0.54"/>
+<circle id="Thumb" cx="26" cy="11" r="8" fill="#F9FBFF"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="17.456" y1="-1.62627" x2="19.7916" y2="23.4435" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B8D0FF"/>
+<stop offset="1" stop-color="#8AABFF"/>
+</linearGradient>
+</defs>
+</svg>

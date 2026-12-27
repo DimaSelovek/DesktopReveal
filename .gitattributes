@@ -1,0 +1,10 @@
+* text=auto eol=lf
+crates/core/** linguist-vendored=true
+crates/platform/** linguist-vendored=true
+crates/compose/** linguist-vendored=true
+crates/motion/** linguist-vendored=true
+crates/shapes/** linguist-vendored=true
+crates/winrust-common/** linguist-vendored=true
+*.bgra binary
+*.ico binary
+*.png binary
